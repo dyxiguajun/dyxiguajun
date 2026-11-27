@@ -35,4 +35,15 @@ I'm a computer science student at Oregon State University. I make videos and bui
 
 Language percentages describe code in public repositories.
 
+<p align="center">
+  <a href="https://ghfind.com/u/dyxiguajun?ref=badge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/dyxiguajun?theme=dark&amp;lang=en" />
+      <source media="(prefers-color-scheme: light)" srcset="https://ghfind.com/api/card/mini/dyxiguajun?theme=light&amp;lang=en" />
+      <img src="https://ghfind.com/api/card/mini/dyxiguajun?theme=light&amp;lang=en" alt="GitHub Roast scorecard by ghfind" width="440" />
+    </picture>
+  </a>
+</p>
+<p align="center"><sub>A just-for-fun rating by ghfind.</sub></p>
+
 </details>
