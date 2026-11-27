@@ -6,6 +6,8 @@
 
 I'm a computer science student at Oregon State University. I make videos and build tools for my own workflow.
 
+[Bili CC](https://github.com/dyxiguajun/bili-cc-extractor#选择版本) is my subtitle tool for Bilibili. Run it on one computer or host it on a NAS for Chrome and Android.
+
 [Bilibili](https://space.bilibili.com/402631059) · [dyxiguajun@outlook.com](mailto:dyxiguajun@outlook.com)
 
 <details>
