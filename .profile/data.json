@@ -1,0 +1,299 @@
+{
+ "key": "4cbfd476",
+ "stars": 29,
+ "contributions": 200,
+ "repos": 14,
+ "followers": 3,
+ "languages": [
+  [
+   "Python",
+   1034823
+  ],
+  [
+   "JavaScript",
+   600962
+  ],
+  [
+   "TypeScript",
+   552827
+  ],
+  [
+   "Java",
+   278928
+  ],
+  [
+   "CSS",
+   163753
+  ],
+  [
+   "HTML",
+   125782
+  ],
+  [
+   "Swift",
+   99654
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 4,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 4,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 3
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "bili-cc-extractor",
+   "url": "https://github.com/dyxiguajun/bili-cc-extractor",
+   "text": "Bili CC for one computer. Paste a Bilibili link to copy subtitles or download an SRT.",
+   "fork": false,
+   "stars": 6,
+   "language": "Python",
+   "topics": [
+    "bilibili",
+    "python",
+    "subtitles",
+    "bili-cc"
+   ]
+  },
+  {
+   "name": "streamer-voice-animator",
+   "url": "https://github.com/dyxiguajun/streamer-voice-animator",
+   "text": "Drive a PNG avatar with your voice and show live captions in comic speech bubbles.",
+   "fork": false,
+   "stars": 3,
+   "language": "Java",
+   "topics": [
+    "android",
+    "electron",
+    "live-captions",
+    "macos",
+    "pngtuber",
+    "speech-recognition",
+    "streaming",
+    "virtual-avatar",
+    "windows"
+   ]
+  },
+  {
+   "name": "CallRool-App",
+   "url": "https://github.com/dyxiguajun/CallRool-App",
+   "text": "一个用于班委快捷考勤的工具APP，欢迎前来测试",
+   "fork": true,
+   "stars": 3,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "autotype-site",
+   "url": "https://github.com/dyxiguajun/autotype-site",
+   "text": "Official product and policy website for AutoType, a local-first Windows typing simulator.",
+   "fork": false,
+   "stars": 3,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "openclaw-launcher",
+   "url": "https://github.com/dyxiguajun/openclaw-launcher",
+   "text": "Windows desktop prototype for viewing and controlling a local OpenClaw gateway.",
+   "fork": false,
+   "stars": 3,
+   "language": "Vue",
+   "topics": []
+  },
+  {
+   "name": "autoclip",
+   "url": "https://github.com/dyxiguajun/autoclip",
+   "text": "Detect scene cuts in videos and export the segments with OpenCV and FFmpeg.",
+   "fork": false,
+   "stars": 3,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "XiGua",
+   "url": "https://github.com/dyxiguajun/XiGua",
+   "text": "Build a personal homepage and Markdown blog with Vue, Python, Docker Compose and GitHub Pages.",
+   "fork": false,
+   "stars": 3,
+   "language": "JavaScript",
+   "topics": [
+    "docker-compose",
+    "github-pages",
+    "markdown-blog",
+    "personal-homepage",
+    "python",
+    "self-hosted",
+    "static-site-generator",
+    "vue"
+   ]
+  },
+  {
+   "name": "onlook-switch",
+   "url": "https://github.com/dyxiguajun/onlook-switch",
+   "text": "A macOS switcher for using Cockpit’s Codex instances in Onlook.",
+   "fork": false,
+   "stars": 2,
+   "language": "Swift",
+   "topics": []
+  },
+  {
+   "name": "Progress",
+   "url": "https://github.com/dyxiguajun/Progress",
+   "text": "A local dashboard for goals, countdowns, and HTTP metrics.",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "bili-cc-server",
+   "url": "https://github.com/dyxiguajun/bili-cc-server",
+   "text": "Self-host Bili CC on a NAS or Linux for subtitle extraction from Chrome, Android, and the web.",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": [
+    "android",
+    "bili-cc",
+    "bilibili",
+    "chrome-extension",
+    "docker",
+    "self-hosted",
+    "subtitles"
+   ]
+  },
+  {
+   "name": "NAS-Photo-Intelligence",
+   "url": "https://github.com/dyxiguajun/NAS-Photo-Intelligence",
+   "text": "Read-only NAS photo indexing, duplicate detection, and visual similarity review.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "dyxiguajun",
+   "url": "https://github.com/dyxiguajun/dyxiguajun",
+   "text": "GitHub profile README for XiGua",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "gptch-search-mcp",
+   "url": "https://github.com/dyxiguajun/gptch-search-mcp",
+   "text": "Search Chinese communities and read selected posts or Bilibili captions from an MCP client.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "page-reader",
+   "url": "https://github.com/dyxiguajun/page-reader",
+   "text": "A local Chrome extension that turns the current web page into editable Markdown.",
+   "fork": false,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  }
+ ]
+}
