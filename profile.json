@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "login": "dyxiguajun",
+  "seed": "#A0B6E4",
+  "seedFromAvatar": false,
+  "scheme": "fidelity",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "projects",
+    "socials",
+    "streak",
+    "stats",
+    "about",
+    "stack",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Hi, I'm",
+    "name": "XiGua",
+    "subtitle": "Ciallo! I'm XiGua!",
+    "typing": true,
+    "avatarShape": "cookie",
+    "chips": [
+      {
+        "icon": "school",
+        "label": "CS @ OSU"
+      },
+      {
+        "icon": "brand:python",
+        "label": "Python"
+      },
+      {
+        "icon": "photo_camera",
+        "label": "Video creator"
+      },
+      {
+        "icon": "desktop_cloud",
+        "label": "Server"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "school",
+        "label": "Computer science at Oregon State University"
+      },
+      {
+        "icon": "location_on",
+        "label": "Corvallis, Oregon, USA. PST"
+      },
+      {
+        "icon": "cake",
+        "label": "2006/10/24"
+      },
+      {
+        "icon": "video_library",
+        "label": "Video Creator - Pr/Ae"
+      },
+      {
+        "icon": "translate",
+        "label": "普通话/English/日本語"
+      },
+      {
+        "icon": "cloud",
+        "label": "Running physical server"
+      },
+      {
+        "icon": "computer",
+        "label": "Windows/MacOS/Linux"
+      },
+      {
+        "icon": "brand:blender",
+        "label": "Blender/3D Printing"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:docker",
+            "label": "Docker"
+          },
+          {
+            "icon": "brand:vuedotjs",
+            "label": "Vue"
+          },
+          {
+            "icon": "brand:git",
+            "label": "Git"
+          },
+          {
+            "icon": "brand:swift",
+            "label": "Swift"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          }
+        ]
+      },
+      {
+        "title": "",
+        "items": [
+          {
+            "icon": "brand:tailscale",
+            "label": "Tailscale"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "onlook-switch",
+      "Progress",
+      "bili-cc-server",
+      "gptch-search-mcp",
+      "page-reader",
+      "CallRool-App"
+    ],
+    "overrides": {
+      "bili-cc-extractor": {
+        "icon": "closed_caption"
+      },
+      "autoclip": {
+        "icon": "content_cut"
+      },
+      "bili-cc-server": {
+        "icon": "video_frame_save",
+        "shape": "cookie12"
+      },
+      "XiGua": {
+        "icon": "language"
+      },
+      "Progress": {
+        "shape": "cookie",
+        "icon": "clock_loader_60"
+      },
+      "page-reader": {
+        "icon": "scan"
+      },
+      "CallRool-App": {
+        "icon": "sync_saved_locally",
+        "shape": "cookie12"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:bilibili",
+        "url": "https://space.bilibili.com/402631059"
+      },
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/dyxiguajun?tab=repositories"
+      },
+      {
+        "icon": "brand:qq",
+        "url": "https://user.qzone.qq.com/3464799824"
+      },
+      {
+        "icon": "brand:youtube",
+        "url": "https://www.youtube.com/@XG_LarryChancen"
+      },
+      {
+        "icon": "brand:instagram",
+        "url": "https://www.instagram.com/dyxiguajun/"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "language",
+        "label": "My website",
+        "url": "https://home.dyxiguajun.dpdns.org/",
+        "style": "filled"
+      },
+      {
+        "icon": "mail",
+        "label": "Outlook",
+        "url": "mailto:dyxiguajun@outlook.com",
+        "style": "tonal"
+      },
+      {
+        "icon": "brand:qq",
+        "label": "QQ Mail",
+        "url": "mailto:dyxiguajun@outlook.com",
+        "style": "tonal"
+      }
+    ]
+  }
+}
