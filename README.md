@@ -1,8 +1,6 @@
-# XiGua
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&pause=1200&color=63DDC1&center=true&width=435&lines=Video+tools%3B+Desktop+apps%3B+Local+automation;OSU+CS+Student;Software+%C3%97+Hardware+%C3%97+AI+%C3%97+Media" alt="XiGua typing" />
-</p>
+<div align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/material/hero-dark.svg"><img src="assets/material/hero-light.svg" alt="XiGua: OSU computer science student building creative tools" width="100%"></picture>
+</div>
 
 I'm a computer science student at Oregon State University. I make videos and build tools for my own workflow.
 
@@ -16,6 +14,12 @@ I'm a computer science student at Oregon State University. I make videos and bui
 `3464799824`
 
 </details>
+
+## Selected projects
+
+<div align="center">
+  <a href="https://github.com/dyxiguajun/bili-cc-extractor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/material/bili-cc-dark.svg"><img src="assets/material/bili-cc-light.svg" alt="Bili CC: Bilibili subtitle extractor" width="48%"></picture></a>&nbsp;<a href="https://github.com/dyxiguajun/autoclip"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/material/autoclip-dark.svg"><img src="assets/material/autoclip-light.svg" alt="AutoClip: scene detection and video clip export" width="48%"></picture></a>
+</div>
 
 ## Activity
 
