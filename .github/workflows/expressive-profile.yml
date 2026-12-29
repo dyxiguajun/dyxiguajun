@@ -5,10 +5,16 @@ on:
     - cron: "17 * * * *"
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - profile.json
       - .profile/icons.json
       - .github/workflows/expressive-profile.yml
+
+# Coalesce queued refreshes without interrupting a running profile write.
+concurrency:
+  group: expressive-profile-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
