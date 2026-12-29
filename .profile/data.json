@@ -1,5 +1,5 @@
 {
- "key": "1baea003",
+ "key": "66085650",
  "stars": 29,
  "contributions": 292,
  "repos": 17,
@@ -191,7 +191,7 @@
   {
    "name": "openclaw-launcher",
    "url": "https://github.com/dyxiguajun/openclaw-launcher",
-   "text": "Windows desktop prototype for viewing and controlling a local OpenClaw gateway.",
+   "text": "[Discontinued 2026-12-29] Windows desktop prototype for monitoring and controlling a local OpenClaw gateway. No further updates planned.",
    "fork": false,
    "stars": 3,
    "language": "Vue",
