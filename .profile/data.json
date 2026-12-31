@@ -1,8 +1,8 @@
 {
- "key": "bdbbc4d1",
+ "key": "9bb1f6ba",
  "stars": 29,
- "contributions": 294,
- "repos": 18,
+ "contributions": 295,
+ "repos": 19,
  "followers": 3,
  "languages": [
   [
@@ -131,7 +131,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 1,
     "day": 31,
     "today": true
    },
@@ -140,7 +140,7 @@
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 2,
   "longest": 3
  },
  "pins": [],
@@ -293,6 +293,22 @@
    "stars": 1,
    "language": "Python",
    "topics": []
+  },
+  {
+   "name": "codex-tweaks-project-tree",
+   "url": "https://github.com/dyxiguajun/codex-tweaks-project-tree",
+   "text": "Nested local projects in the Codex sidebar · 按目录自动嵌套项目，支持折叠、选中高亮和同级拖动排序。Codex Tweaks v3.",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": [
+    "codex",
+    "codex-tweaks-layout",
+    "codex-tweaks-node",
+    "codex-tweaks-package",
+    "project-tree",
+    "sidebar"
+   ]
   },
   {
    "name": "BaseGravity",
