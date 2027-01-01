@@ -1,7 +1,7 @@
 {
- "key": "9bb1f6ba",
+ "key": "8abf20f0",
  "stars": 29,
- "contributions": 295,
+ "contributions": 296,
  "repos": 19,
  "followers": 3,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "JavaScript",
-   714941
+   753592
   ],
   [
    "TypeScript",
@@ -23,7 +23,7 @@
   ],
   [
    "CSS",
-   222744
+   227125
   ],
   [
    "HTML",
@@ -131,11 +131,15 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 2,
     "day": 31,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null
   ]
  ],
@@ -300,7 +304,7 @@
    "text": "Nested local projects in the Codex sidebar · 按目录自动嵌套项目，支持折叠、选中高亮和同级拖动排序。Codex Tweaks v3.",
    "fork": false,
    "stars": 0,
-   "language": null,
+   "language": "JavaScript",
    "topics": [
     "codex",
     "codex-tweaks-layout",
